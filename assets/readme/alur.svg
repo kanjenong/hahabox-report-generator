@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">Tiga langkah membuat report</title>
+  <desc id="desc">Langkah 1: pilih file CSV atau Excel. Langkah 2: generate report. Langkah 3: export PDF.</desc>
+  <rect width="1200" height="230" rx="28" fill="#ffffff"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#000000">
+    <g transform="translate(24 24)">
+      <rect width="368" height="182" rx="20" fill="#ffd731" stroke="#000"/>
+      <text x="24" y="76" font-family="Impact, 'Arial Narrow Bold', 'Arial Narrow', sans-serif" font-size="68" font-weight="700">1</text>
+      <text x="24" y="112" font-size="30" font-weight="700">Pilih file</text>
+      <text x="24" y="142" font-size="20" font-weight="500">CSV atau Excel hasil export</text>
+      <text x="24" y="166" font-size="20" font-weight="500">dari dashboard photobooth</text>
+    </g>
+    <g transform="translate(416 24)">
+      <rect width="368" height="182" rx="20" fill="#55db9c" stroke="#000"/>
+      <text x="24" y="76" font-family="Impact, 'Arial Narrow Bold', 'Arial Narrow', sans-serif" font-size="68" font-weight="700">2</text>
+      <text x="24" y="112" font-size="30" font-weight="700">Generate report</text>
+      <text x="24" y="142" font-size="20" font-weight="500">Isi nama mitra dan bagi hasil,</text>
+      <text x="24" y="166" font-size="20" font-weight="500">report langsung tersusun</text>
+    </g>
+    <g transform="translate(808 24)">
+      <rect width="368" height="182" rx="20" fill="#e9ccff" stroke="#000"/>
+      <text x="24" y="76" font-family="Impact, 'Arial Narrow Bold', 'Arial Narrow', sans-serif" font-size="68" font-weight="700">3</text>
+      <text x="24" y="112" font-size="30" font-weight="700">Export PDF</text>
+      <text x="24" y="142" font-size="20" font-weight="500">Simpan sebagai PDF A4,</text>
+      <text x="24" y="166" font-size="20" font-weight="500">siap dikirim ke mitra</text>
+    </g>
+  </g>
+</svg>

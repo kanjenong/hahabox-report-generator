@@ -1,0 +1,11 @@
+# Data mitra dan hasil report tidak disimpan di repo
+*.csv
+*.xlsx
+*.xls
+*.pdf
+
+# Berkas lokal
+.claude/
+.DS_Store
+kunci-report.html
+report-generator.html

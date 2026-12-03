@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">HAHA BOX Report Generator</title>
+  <desc id="desc">Ubah file transaksi photobooth menjadi report siap kirim ke mitra, langsung di browser. Di kanan: contoh scorecard dan pembagian bagi hasil.</desc>
+
+  <rect x="1" y="1" width="1198" height="418" rx="28" fill="#dceeff" stroke="#000000" stroke-width="2"/>
+
+  <g id="stickers" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" letter-spacing="0.6" text-anchor="middle">
+    <g transform="rotate(-7 96 60)"><rect x="56" y="40" width="80" height="40" rx="16" fill="#ffd731" stroke="#000"/><text x="96" y="67">CSV</text></g>
+    <g transform="rotate(5 198 60)"><rect x="152" y="40" width="92" height="40" rx="16" fill="#55db9c" stroke="#000"/><text x="198" y="67">XLSX</text></g>
+    <g transform="rotate(-4 300 60)"><rect x="260" y="40" width="80" height="40" rx="16" fill="#e9ccff" stroke="#000"/><text x="300" y="67">PDF</text></g>
+  </g>
+
+  <g id="title-block" fill="#000000">
+    <g font-family="Impact, 'Arial Narrow Bold', 'Arial Narrow', 'Helvetica Neue Condensed Bold', sans-serif" font-size="124" font-weight="700">
+      <text x="54" y="200">REPORT</text>
+      <text x="54" y="308">GENERATOR</text>
+    </g>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="500">
+      <text x="56" y="354">Ubah file transaksi photobooth jadi report</text>
+      <text x="56" y="386">siap kirim ke mitra, langsung di browser.</text>
+    </g>
+  </g>
+
+  <g id="project-proof" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#000000">
+    <rect x="760" y="44" width="384" height="332" rx="20" fill="#ffffff" stroke="#000"/>
+    <rect x="784" y="68" width="336" height="104" rx="16" fill="#ffd731" stroke="#000"/>
+    <text x="804" y="100" font-size="18" font-weight="700" letter-spacing="0.5">TOTAL PENDAPATAN</text>
+    <text x="804" y="156" font-family="Impact, 'Arial Narrow Bold', 'Arial Narrow', sans-serif" font-size="54" font-weight="700">Rp1.650.000</text>
+
+    <rect x="784" y="188" width="160" height="92" rx="16" fill="#ffffff" stroke="#000"/>
+    <text x="800" y="218" font-size="18" font-weight="700" letter-spacing="0.5">TRANSAKSI</text>
+    <text x="800" y="264" font-family="Impact, 'Arial Narrow Bold', 'Arial Narrow', sans-serif" font-size="42" font-weight="700">73</text>
+    <rect x="960" y="188" width="160" height="92" rx="16" fill="#ffffff" stroke="#000"/>
+    <text x="976" y="218" font-size="18" font-weight="700" letter-spacing="0.5">KUNJUNGAN</text>
+    <text x="976" y="264" font-family="Impact, 'Arial Narrow Bold', 'Arial Narrow', sans-serif" font-size="42" font-weight="700">49</text>
+
+    <rect x="784" y="300" width="336" height="22" rx="11" fill="#5c4ade" stroke="#000"/>
+    <path d="M795 300.5 H851 V321.5 H795 A10.5 10.5 0 0 1 795 300.5 Z" fill="#e9ccff" stroke="#000"/>
+    <text x="784" y="354" font-size="18" font-weight="700">MITRA 20%</text>
+    <text x="1120" y="354" font-size="18" font-weight="700" text-anchor="end">HAHA BOX 80%</text>
+
+    <g transform="rotate(9 1098 52)"><rect x="1050" y="32" width="112" height="38" rx="16" fill="#fb4903" stroke="#000"/><text x="1106" y="58" font-size="18" font-weight="700" letter-spacing="0.6" text-anchor="middle">CONTOH</text></g>
+  </g>
+</svg>
